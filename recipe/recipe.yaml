@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dbt-bigquery
-  version: 1.12.4
+  version: "1.12.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 05cb22a216faa96ca05101cacbe658543e95a4e7446c7c5a1d2d7f23789b2bee
+  sha256: 96369d72947df0453f8f5b6763266f758abf8fae315214559914a0850925dc21
 
 build:
   number: 0
